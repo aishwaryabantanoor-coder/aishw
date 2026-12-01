@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aishwarya – Computer Science Engineering Student at PES Institute of Technology and Management, Shivamogga. Aspiring Software Developer with interest in AI, programming, and emerging technologies." />
+  <meta name="keywords" content="Aishwarya, portfolio, computer science, software developer, VTU, PES Shivamogga, machine learning, Karnataka" />
+  <meta name="author" content="Aishwarya" />
+  <meta property="og:title" content="Aishwarya | CS Engineer & Aspiring Developer" />
+  <meta property="og:description" content="Portfolio of Aishwarya – CSE student, ML enthusiast, and aspiring software developer." />
+  <meta property="og:type" content="website" />
+  <title>Aishwarya | CS Engineer & Aspiring Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Global background mesh (decorative, sits behind all content) -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="mesh-orb mesh-orb-1"></div>
+    <div class="mesh-orb mesh-orb-2"></div>
+    <div class="mesh-orb mesh-orb-3"></div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Aishwarya<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-text">
+        <p class="hero-greeting">👋 Hello, World!</p>
+        <h1 class="hero-name">Hi, I'm <span class="gradient-text">Aishwarya</span></h1>
+        <h2 class="hero-role">Computer Science Engineering Student<br /><span class="role-accent">Aspiring Software Developer</span></h2>
+        <p class="hero-tagline">Building practical solutions through code, creativity, and technology.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="https://drive.google.com/file/d/1426T0GfytbG-xEndNtvYEPTS7ZxORu15/view?usp=drivesdk" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-social">
+          <a href="mailto:aishwaryabantanoor4@gmail.com" class="social-icon" title="Email" aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/aishwarya-bantanoor-a815b93a6" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/aishwaryabantanoor-coder/aishw" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-photo-wrap">
+              <img src="assets/profile.jpeg" alt="Aishwarya – CSE Student" class="avatar-photo" />
+            </div>
+          </div>
+          <div class="visual-badges">
+            <div class="badge badge-1">
+              <span class="badge-icon">🤖</span>
+              <span>AI Enthusiast</span>
+            </div>
+            <div class="badge badge-2">
+              <span class="badge-icon">💻</span>
+              <span>Developer</span>
+            </div>
+            <div class="badge badge-3">
+              <span class="badge-icon">🌱</span>
+              <span>Lifelong Learner</span>
+            </div>
+          </div>
+          <div class="visual-stats">
+            <div class="stat">
+              <span class="stat-number">8.37</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Who am I?</p>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm <strong>Aishwarya</strong>, a first-year Computer Science and Engineering student at <strong>PES Institute of Technology and Management, Shivamogga</strong>, affiliated to Visvesvaraya Technological University (VTU). I'm passionate about software development, Artificial Intelligence, and building technology that solves real-world problems.</p>
+          <p>My journey in tech started with a curiosity about how software works. That curiosity has led me to explore programming languages like Java, Python, and C, work on machine learning projects, and participate in national-level competitions like the Smart India Hackathon.</p>
+          <p>I believe in learning by doing. Whether it's building a crop disease detection model, designing fire safety systems, or contributing to team hackathons, I always look for opportunities to apply what I learn in meaningful ways.</p>
+          <p>Right now, I'm focused on strengthening my foundations in data structures, algorithms, and software engineering principles — preparing myself for internships and collaborative projects in the software industry.</p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <span class="highlight-icon">🎓</span>
+              <div>
+                <strong>Currently Pursuing</strong>
+                <span>B.E. CSE, VTU (2025–2029)</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <span class="highlight-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>Karnataka, India</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <span class="highlight-icon">🗣️</span>
+              <div>
+                <strong>Languages</strong>
+                <span>English, Kannada</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <span class="highlight-icon">🎯</span>
+              <div>
+                <strong>Interests</strong>
+                <span>AI, Software Dev, Problem-Solving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-info-card">
+            <div class="info-card-header">
+              <div class="info-avatar">
+              <img src="assets/profile.jpg" alt="Aishwarya" style="width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:50%;" />
+            </div>
+              <div>
+                <h3>Aishwarya</h3>
+                <p>CSE Student · VTU</p>
+              </div>
+            </div>
+            <div class="info-items">
+              <div class="info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10.5V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12c0 1.1.9 2 2 2h16a2 2 0 002-2v-3.5"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+                <span>aishwaryabantanoor4@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                <span>8904390341</span>
+              </div>
+              <div class="info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Shahapur(T), Karnataka</span>
+              </div>
+              <div class="info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                <a href="https://www.linkedin.com/in/aishwarya-bantanoor-a815b93a6" target="_blank" rel="noopener noreferrer" style="color:var(--accent-purple)">LinkedIn Profile</a>
+              </div>
+            </div>
+            <a href="https://drive.google.com/file/d/1426T0GfytbG-xEndNtvYEPTS7ZxORu15/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:1.5rem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I know</p>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tag-java">☕ Java</span>
+            <span class="skill-tag tag-python">🐍 Python</span>
+            <span class="skill-tag tag-c">🔵 C</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Technical Knowledge</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tag-oop">🏗️ OOP</span>
+            <span class="skill-tag tag-dsa">📊 Data Structures</span>
+            <span class="skill-tag tag-ps">🧩 Problem-Solving</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Tools &amp; Software</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tag-github">🐙 GitHub</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tag-soft">💬 Communication</span>
+            <span class="skill-tag tag-soft">🤝 Team Collaboration</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I've built</p>
+        <h2 class="section-title">Academic <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-card-header">
+            <div class="project-icon">🌿</div>
+            <span class="project-status status-complete">Completed</span>
+          </div>
+          <h3 class="project-title">Crop Disease Detection Model</h3>
+          <p class="project-type">IDT Project · Machine Learning</p>
+          <p class="project-description">Developed a machine learning model to detect crop diseases using plant leaf images. Applied image processing and classification techniques to identify diseased and healthy leaves, aiming to support early detection and improve agricultural productivity.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Machine Learning</span>
+            <span class="tech-tag">Image Processing</span>
+            <span class="tech-tag">Classification</span>
+            <span class="tech-tag">Python</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aishwaryabantanoor-coder/aishw" target="_blank" rel="noopener noreferrer" class="project-btn btn-ghost">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-card-header">
+            <div class="project-icon">🔥</div>
+            <span class="project-status status-complete">Completed</span>
+          </div>
+          <h3 class="project-title">Smart Fire Safety Model</h3>
+          <p class="project-type">IDT Project · IoT / Safety Systems</p>
+          <p class="project-description">Developed a smart fire safety model designed to detect fire hazards and enhance safety in real environments. Demonstrated an approach for early fire detection and alerting to help prevent potential fire-related incidents and reduce risk.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Fire Detection</span>
+            <span class="tech-tag">Safety Systems</span>
+            <span class="tech-tag">Alerting</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aishwaryabantanoor-coder/aishw" target="_blank" rel="noopener noreferrer" class="project-btn btn-ghost">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card project-card-wip">
+          <div class="project-card-header">
+            <div class="project-icon">🏫</div>
+            <span class="project-status status-wip">In Progress</span>
+          </div>
+          <h3 class="project-title">CampusMate</h3>
+          <p class="project-type">Personal Project · Web Application</p>
+          <p class="project-description">A student-focused web application designed to organize useful campus features and simplify student activities. Currently under active development — new features are being added progressively. This card will be updated as the project evolves.</p>
+          <div class="project-tech">
+            <span class="tech-tag tech-tag-placeholder">Web App</span>
+            <span class="tech-tag tech-tag-placeholder">Student Tools</span>
+            <span class="tech-tag tech-tag-placeholder">Add Tech Stack ✏️</span>
+          </div>
+          <div class="project-links">
+            <!-- Replace # with your GitHub repo URL when you create one -->
+            <a href="#" class="project-btn btn-ghost" title="Add GitHub URL in index.html">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub (Add URL)
+            </a>
+            <!-- Uncomment and add URL when live demo is ready
+            <a href="#" class="project-btn btn-primary-sm" target="_blank">
+              🚀 Live Demo
+            </a>
+            -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">My academic journey</p>
+        <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="timeline-icon">🎓</div>
+              <div class="timeline-meta">
+                <span class="timeline-year">2025 – 2029</span>
+                <span class="timeline-badge badge-current">Current</span>
+              </div>
+            </div>
+            <h3>Bachelor of Engineering — Computer Science</h3>
+            <p class="timeline-institute">PES Institute of Technology and Management, Shivamogga</p>
+            <p class="timeline-university">Visvesvaraya Technological University (VTU)</p>
+            <div class="timeline-score">
+              <span class="score-label">CGPA</span>
+              <span class="score-value">8.37</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="timeline-icon">📚</div>
+              <div class="timeline-meta">
+                <span class="timeline-year">2023 – 2025</span>
+              </div>
+            </div>
+            <h3>12th / PUC — State Board</h3>
+            <p class="timeline-institute">Ramabai Jahagirdar PU College, Kalaburagi</p>
+            <div class="timeline-score">
+              <span class="score-label">Percentage</span>
+              <span class="score-value">84%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="timeline-icon">🏫</div>
+              <div class="timeline-meta">
+                <span class="timeline-year">2023</span>
+              </div>
+            </div>
+            <h3>10th / SSLC — State Board</h3>
+            <p class="timeline-institute">Karnataka Public School, Sagar Shahpur</p>
+            <div class="timeline-score">
+              <span class="score-label">Percentage</span>
+              <span class="score-value">83.36%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Credentials</p>
+        <h2 class="section-title">Certifi<span class="gradient-text">cations</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap">
+            <span class="cert-icon">🤖</span>
+          </div>
+          <div class="cert-body">
+            <h3>Introduction to Artificial Intelligence</h3>
+            <p class="cert-issuer">Simplilearn SkillUp</p>
+            <p class="cert-year">2025</p>
+          </div>
+          <div class="cert-footer">
+            <!-- Replace # with your certificate URL when available -->
+            <a href="#" class="cert-link" title="Add certificate URL in index.html">
+              View Certificate <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap">
+            <span class="cert-icon">📊</span>
+          </div>
+          <div class="cert-body">
+            <h3>Excel Dashboard for Beginners</h3>
+            <p class="cert-issuer">Simplilearn SkillUp</p>
+            <p class="cert-year">2026</p>
+          </div>
+          <div class="cert-footer">
+            <!-- Replace # with your certificate URL when available -->
+            <a href="#" class="cert-link" title="Add certificate URL in index.html">
+              View Certificate <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS ========== -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Beyond the classroom</p>
+        <h2 class="section-title">Achievements &amp; <span class="gradient-text">Activities</span></h2>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="achievement-card">
+          <div class="achievement-icon">🇮🇳</div>
+          <div class="achievement-body">
+            <h3>Smart India Hackathon (SIH)</h3>
+            <p>Participated in India's prestigious national-level hackathon, contributing to collaborative problem-solving and innovative ideas alongside a team. SIH challenges students to solve real-world problems using technology.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon">🧠</div>
+          <div class="achievement-body">
+            <h3>Inter-College Quiz Competition</h3>
+            <p>Participated in an inter-college quiz competition, demonstrating domain knowledge, quick thinking, teamwork, and problem-solving skills in a competitive academic environment.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESUME ========== -->
+  <section class="section resume-section" id="resume">
+    <div class="container">
+      <div class="resume-cta-box">
+        <div class="resume-cta-text">
+          <h2>Want to know more?</h2>
+          <p>Download my full resume to see my complete background, projects, and credentials — ready for internship and opportunity applications.</p>
+        </div>
+        <a href="https://drive.google.com/file/d/1426T0GfytbG-xEndNtvYEPTS7ZxORu15/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Let's connect</p>
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">I'm open to internship opportunities, collaborative projects, and conversations about tech. Feel free to reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <a href="mailto:aishwaryabantanoor4@gmail.com" class="contact-item">
+              <div class="contact-item-icon email-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <p class="contact-item-label">Email</p>
+                <p class="contact-item-value">aishwaryabantanoor4@gmail.com</p>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/aishwarya-bantanoor-a815b93a6" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-item-icon linkedin-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <p class="contact-item-label">LinkedIn</p>
+                <p class="contact-item-value">aishwarya-bantanoor</p>
+              </div>
+            </a>
+            <!-- Replace # with your GitHub URL when available -->
+            <a href="https://github.com/aishwaryabantanoor-coder/aishw" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-item-icon github-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </div>
+              <div>
+                <p class="contact-item-label">GitHub</p>
+                <p class="contact-item-value">aishwaryabantanoor-coder/aishw</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <p class="form-note">📌 This form is not yet connected to a backend. To activate it, see the customization guide below, or use <a href="https://formspree.io" target="_blank" rel="noopener noreferrer">Formspree</a> (free).</p>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="priya@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Hi Aishwarya, I'd love to connect about..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo">Aishwarya<span class="dot">.</span></span>
+          <p>CSE Student · Aspiring Developer · Karnataka, India</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:aishwaryabantanoor4@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/aishwarya-bantanoor-a815b93a6" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/aishwaryabantanoor-coder/aishw" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aishwarya. Built with HTML, CSS &amp; JavaScript.</p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
